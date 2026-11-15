@@ -378,3 +378,27 @@ summary{font-weight:500;letter-spacing:.02em}
  .payment,.timing{font-size:15px;line-height:1.85}
  .flow-steps p{font-size:13px}
 }
+/* まとめて依頼の割引（2026-11-15）：料金の4つの下の表と、詳しい料金・修正条件の1段。 */
+.volume-block{margin:30px auto 0;padding:26px 30px 24px;border:2px solid var(--gold);border-radius:24px;background:#ffffff88;text-align:left}
+.volume-heading h3{font-size:clamp(22px,2vw,28px);line-height:1.5;font-weight:600;letter-spacing:.01em;margin-bottom:10px}
+.volume-heading p{font-size:clamp(15px,1.3vw,18px);line-height:1.85;margin-bottom:18px}.volume-heading p .jp-sentence{display:inline}
+.volume-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--paper);font-variant-numeric:lining-nums tabular-nums}
+.volume-table th,.volume-table td{padding:13px 18px;text-align:center;vertical-align:middle;border-bottom:1px solid var(--line);font-size:clamp(16px,1.45vw,20px);line-height:1.5}
+.volume-table thead th{font-size:clamp(14px,1.2vw,16px);font-weight:700;background:#fbeedd}
+.volume-table tbody tr:last-child>*{border-bottom:0}
+.volume-table tbody th{font-weight:700;white-space:nowrap}
+.volume-table td:nth-child(2){color:#a86a12;font-weight:700;white-space:nowrap}
+.volume-table strong{font-size:clamp(24px,2.1vw,30px);color:var(--red);font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.volume-note{font-size:clamp(14px,1.2vw,16px);line-height:1.85;margin:16px 0 0}.volume-note .jp-sentence{display:inline}
+#price .compact-terms .terms-volume{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+#price .compact-terms .terms-volume h3{font-size:17px;line-height:1.5;margin-bottom:8px;font-weight:600}
+.volume-terms-table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:14px;line-height:1.5;font-variant-numeric:lining-nums tabular-nums}
+.volume-terms-table th,.volume-terms-table td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.volume-terms-table thead th{font-weight:600;vertical-align:bottom}.volume-terms-table .jp-sentence{white-space:nowrap}
+.volume-terms-table th[scope=row],.volume-terms-table thead th:first-child{text-align:left;white-space:normal;font-weight:500}
+@media(max-width:720px){
+ .volume-block{padding:22px 14px 18px;border-radius:18px}.volume-heading h3{font-size:20px}.volume-heading p{font-size:15px}.volume-heading p .jp-sentence{display:block}
+ .volume-table th,.volume-table td{padding:11px 6px;font-size:15px}.volume-table thead th{font-size:13px}.volume-table strong{font-size:22px}
+ .volume-note{font-size:14px}.volume-note .jp-sentence{display:block}
+ .volume-terms-table{font-size:12.5px}.volume-terms-table th,.volume-terms-table td{padding:6px 3px}.volume-terms-table .volume-sub{display:block}
+}
